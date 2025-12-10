@@ -84,13 +84,11 @@ function selectmouse(e)
   }
 }
 
-setTimeout(() => {
-  document.onmousedown = selectmouse;
-  document.onmouseup = new Function("isdrag=false");
-  document.querySelectorAll('.hidden').forEach(item => {
-    item.classList.remove('hidden');
-  })
-}, 30);
+document.onmousedown = selectmouse;
+document.onmouseup = new Function("isdrag=false");
+document.querySelectorAll('.hidden').forEach(item => {
+  item.classList.remove('hidden');
+})
 
 //-->
 </script>
